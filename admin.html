@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin Panel | Lost and Found</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <div class="header">
+     <img src="https://iobm.edu.pk/wp-content/uploads/2023/09/IoBM-Logo-2020-Complete-B-03.png">
+    <h1>IOBM Lost and Found Portal</h1>
+  </div>
+
+  <div class="menu">
+    <a href="index.html">Home</a>
+    <a href="items.html">All Items</a>
+    <a href="report-lost.html">Report Lost</a>
+    <a href="report-found.html">Report Found</a>
+    <a href="dashboard.html" id="menuDashboard" style="display: none;">Dashboard</a>
+    <a href="admin.html" id="menuAdmin" class="active" style="display: none;">Admin</a>
+    <a href="login.html" id="menuLogin">Log In</a>
+    <a href="index.html" id="menuLogout" style="display: none;" onclick="logout()">Log Out</a>
+  </div>
+
+  <div class="main">
+    <h1>Admin Panel</h1>
+    <p>Check the claims, change the status of items and keep the records correct.</p>
+    <div class="success" id="message" style="display: none;"></div>
+
+    <h2>Claims to Check</h2>
+    <div id="claims"></div>
+
+    <h2>All Reports</h2>
+    <button type="button" class="button" id="downloadButton">Download for Excel</button>
+    <button type="button" class="button" id="resetButton">Reset sample data</button>
+    <br><br>
+    <div class="table-box">
+      <table>
+        <thead>
+          <tr>
+            <th>No.</th>
+            <th>Item</th>
+            <th>Type</th>
+            <th>Location</th>
+            <th>Date</th>
+            <th>Status</th>
+            <th>Action</th>
+          </tr>
+        </thead>
+        <tbody id="reports"></tbody>
+      </table>
+    </div>
+  </div>
+
+  <div class="footer">
+    <p>University Lost and Found Portal. ICT Lab semester project by Sumaira Shah, Muhammad Shafay and M. Saad Tariq.</p>
+  </div>
+
+  <script src="js/config.js"></script>
+  <script src="js/storage.js"></script>
+  <script src="js/common.js"></script>
+  <script src="js/admin.js"></script>
+
+</body>
+</html>

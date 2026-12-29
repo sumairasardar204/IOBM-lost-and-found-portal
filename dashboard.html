@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dashboard | Lost and Found</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <div class="header">
+    <img src="https://iobm.edu.pk/wp-content/uploads/2023/09/IoBM-Logo-2020-Complete-B-03.png">
+    <h1>IOBM Lost and Found Portal</h1>
+  </div>
+
+  <div class="menu">
+    <a href="index.html">Home</a>
+    <a href="items.html">All Items</a>
+    <a href="report-lost.html">Report Lost</a>
+    <a href="report-found.html">Report Found</a>
+    <a href="dashboard.html" id="menuDashboard" class="active" style="display: none;">Dashboard</a>
+    <a href="admin.html" id="menuAdmin" style="display: none;">Admin</a>
+    <a href="login.html" id="menuLogin">Log In</a>
+    <a href="index.html" id="menuLogout" style="display: none;" onclick="logout()">Log Out</a>
+  </div>
+
+  <div class="main">
+    <h1 id="hello">Dashboard</h1>
+    <p>Your reports and claims, with their status.</p>
+    <a href="report-lost.html" class="button">Report lost item</a>
+    <a href="report-found.html" class="button">Report found item</a>
+
+    <h2>My Reports</h2>
+    <div class="item-list" id="myReports"></div>
+
+    <h2>My Claims</h2>
+    <p id="noClaims" style="display: none;">
+      You have no claims yet. Look at <a href="items.html">all items</a>. When you see your item, open it and send a claim.
+    </p>
+    <div class="table-box" id="claimsTable">
+      <table>
+        <thead>
+          <tr>
+            <th>Item</th>
+            <th>Your proof</th>
+            <th>Date</th>
+            <th>Result</th>
+          </tr>
+        </thead>
+        <tbody id="myClaims"></tbody>
+      </table>
+    </div>
+  </div>
+
+  <div class="footer">
+    <p>University Lost and Found Portal. ICT Lab semester project by Sumaira Shah, Muhammad Shafay and M. Saad Tariq.</p>
+  </div>
+
+  <script src="js/config.js"></script>
+  <script src="js/storage.js"></script>
+  <script src="js/common.js"></script>
+  <script src="js/dashboard.js"></script>
+
+</body>
+</html>

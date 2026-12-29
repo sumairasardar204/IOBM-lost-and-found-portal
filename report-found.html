@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Report Found Item | Lost and Found</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <div class="header">
+   <img src="https://iobm.edu.pk/wp-content/uploads/2023/09/IoBM-Logo-2020-Complete-B-03.png">
+    <h1>IOBM Lost and Found Portal</h1>
+  </div>
+
+  <div class="menu">
+    <a href="index.html">Home</a>
+    <a href="items.html">All Items</a>
+    <a href="report-lost.html">Report Lost</a>
+    <a href="report-found.html" class="active">Report Found</a>
+    <a href="dashboard.html" id="menuDashboard" style="display: none;">Dashboard</a>
+    <a href="admin.html" id="menuAdmin" style="display: none;">Admin</a>
+    <a href="login.html" id="menuLogin">Log In</a>
+    <a href="index.html" id="menuLogout" style="display: none;" onclick="logout()">Log Out</a>
+  </div>
+
+  <div class="main">
+    <h1>Report a Found Item</h1>
+    <p>Thank you for helping. Do not write private details like card numbers. The owner must tell us those as proof.</p>
+
+    <form class="form-box" id="reportForm">
+      <label for="name">Item name</label>
+      <input type="text" id="name" maxlength="60" placeholder="Black wallet">
+      <p class="error" id="nameError"></p>
+
+      <label for="category">Category</label>
+      <select id="category">
+        <option value="">Choose a category</option>
+      </select>
+      <p class="error" id="categoryError"></p>
+
+      <label for="location">Where you found it</label>
+      <select id="location">
+        <option value="">Choose a location</option>
+      </select>
+      <p class="error" id="locationError"></p>
+
+      <label for="date">Date you found it</label>
+      <input type="date" id="date">
+      <p class="error" id="dateError"></p>
+
+      <label for="description">Description</label>
+      <textarea id="description" maxlength="500" placeholder="Color, size, brand"></textarea>
+      <p class="error" id="descriptionError"></p>
+
+      <label for="image">Picture</label>
+      <input type="file" id="image" accept="image/*">
+      <img id="preview" alt="Your picture" style="display: none;">
+      <p class="error" id="imageError"></p>
+
+      <label for="contact">Your email or phone</label>
+      <input type="text" id="contact" maxlength="80">
+      <p class="hint">Only logged in users can see this.</p>
+      <p class="error" id="contactError"></p>
+
+      <button type="submit" class="button">Save report</button>
+      <p class="error" id="formError"></p>
+    </form>
+  </div>
+
+  <div class="footer">
+    <p>University Lost and Found Portal. ICT Lab semester project by Sumaira Shah, Muhammad Shafay and M. Saad Tariq.</p>
+  </div>
+
+  <script src="js/config.js"></script>
+  <script src="js/storage.js"></script>
+  <script src="js/common.js"></script>
+  <script>
+    let reportType = "found";
+  </script>
+  <script src="js/report.js"></script>
+
+</body>
+</html>

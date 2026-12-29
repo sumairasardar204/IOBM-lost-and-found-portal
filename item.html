@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Item | Lost and Found</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <div class="header">
+    <img src="https://iobm.edu.pk/wp-content/uploads/2023/09/IoBM-Logo-2020-Complete-B-03.png">
+    <h1>IOBM Lost and Found Portal</h1>
+  </div>
+
+  <div class="menu">
+    <a href="index.html">Home</a>
+    <a href="items.html">All Items</a>
+    <a href="report-lost.html">Report Lost</a>
+    <a href="report-found.html">Report Found</a>
+    <a href="dashboard.html" id="menuDashboard" style="display: none;">Dashboard</a>
+    <a href="admin.html" id="menuAdmin" style="display: none;">Admin</a>
+    <a href="login.html" id="menuLogin">Log In</a>
+    <a href="index.html" id="menuLogout" style="display: none;" onclick="logout()">Log Out</a>
+  </div>
+
+  <div class="main">
+    <div id="notFound" style="display: none;">
+      <h1>Item not found</h1>
+      <p>This report was removed or the link is wrong. <a href="items.html">See all items</a></p>
+    </div>
+
+    <div id="itemPart">
+      <div class="success" id="savedMessage" style="display: none;"></div>
+
+      <h1 id="itemName"></h1>
+      <div id="itemPicture"></div>
+
+      <table class="details-table">
+        <tr>
+          <th>Item number</th>
+          <td id="itemNumber"></td>
+        </tr>
+        <tr>
+          <th>Status</th>
+          <td id="itemStatus"></td>
+        </tr>
+        <tr>
+          <th>Category</th>
+          <td id="itemCategory"></td>
+        </tr>
+        <tr>
+          <th id="placeTitle">Location</th>
+          <td id="itemLocation"></td>
+        </tr>
+        <tr>
+          <th>Date</th>
+          <td id="itemDate"></td>
+        </tr>
+        <tr>
+          <th>Contact</th>
+          <td id="itemContact"></td>
+        </tr>
+        <tr>
+          <th>Description</th>
+          <td id="itemDescription"></td>
+        </tr>
+      </table>
+
+      <div class="note" id="claimNote" style="display: none;"></div>
+      <button type="button" class="button" id="loginButton" style="display: none;">Log in to claim this item</button>
+
+      <form class="form-box" id="claimForm" style="display: none;">
+        <h2>Is this yours?</h2>
+
+        <label for="proof">How can you prove it?</label>
+        <textarea id="proof"></textarea>
+        <p class="hint">Write something only the owner knows, like a mark, a serial number or what is inside.</p>
+        <p class="error" id="proofError"></p>
+
+        <label for="claimContact">Your email or phone</label>
+        <input type="text" id="claimContact">
+        <p class="error" id="contactError"></p>
+
+        <button type="submit" class="button">Send claim</button>
+      </form>
+    </div>
+  </div>
+
+  <div class="footer">
+    <p>University Lost and Found Portal. ICT Lab semester project by Sumaira Shah, Muhammad Shafay and M. Saad Tariq.</p>
+  </div>
+
+  <script src="js/config.js"></script>
+  <script src="js/storage.js"></script>
+  <script src="js/common.js"></script>
+  <script src="js/item.js"></script>
+
+</body>
+</html>

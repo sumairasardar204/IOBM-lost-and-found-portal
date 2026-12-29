@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>University Lost and Found Portal</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <div class="header">
+    <img src="https://iobm.edu.pk/wp-content/uploads/2023/09/IoBM-Logo-2020-Complete-B-03.png">
+    <h1>IOBM Lost and Found Portal</h1>
+  </div>
+
+  <div class="menu">
+    <a href="index.html" class="active">Home</a>
+    <a href="items.html">All Items</a>
+    <a href="report-lost.html">Report Lost</a>
+    <a href="report-found.html">Report Found</a>
+    <a href="dashboard.html" id="menuDashboard" style="display: none;">Dashboard</a>
+    <a href="admin.html" id="menuAdmin" style="display: none;">Admin</a>
+    <a href="login.html" id="menuLogin">Log In</a>
+    <a href="index.html" id="menuLogout" style="display: none;" onclick="logout()">Log Out</a>
+  </div>
+
+  <div class="main">
+    <div class="welcome">
+      <h1>Lost something on campus? Look here first.</h1>
+      <p>Students and staff report lost and found items in one place. Search for your item, or tell others what you found.</p>
+      <form action="items.html">
+        <input type="text" name="search" placeholder="wallet, keys, ID card" aria-label="Search items">
+        <button type="submit" class="button">Search</button>
+      </form>
+      <a href="report-lost.html" class="button">I lost something</a>
+      <a href="report-found.html" class="button">I found something</a>
+    </div>
+
+    <h2>Found Items</h2>
+    <div class="item-list" id="foundItems"></div>
+
+    <h2>Still Missing</h2>
+    <div class="item-list" id="lostItems"></div>
+    <a href="items.html">See all items</a>
+
+    <h2>How It Works</h2>
+    <ol>
+      <li><b>Report:</b> Write what you lost or found, where and when. Add a picture if you have one.</li>
+      <li><b>Search and claim:</b> Find your item in the list and send a claim with proof that it is yours.</li>
+      <li><b>Get it back:</b> The admin checks your proof. When it is approved, you collect your item.</li>
+    </ol>
+  </div>
+
+  <div class="footer">
+    <p>University Lost and Found Portal. ICT Lab semester project by Sumaira Shah, Muhammad Shafay and M.Saad Tariq.</p>
+  </div>
+
+  <script src="js/config.js"></script>
+  <script src="js/storage.js"></script>
+  <script src="js/common.js"></script>
+  <script src="js/home.js"></script>
+
+</body>
+</html>

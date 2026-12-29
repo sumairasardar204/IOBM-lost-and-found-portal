@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>All Items | Lost and Found</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <div class="header">
+   <img src="https://iobm.edu.pk/wp-content/uploads/2023/09/IoBM-Logo-2020-Complete-B-03.png">
+    <h1>IOBM Lost and Found Portal</h1>
+  </div>
+
+  <div class="menu">
+    <a href="index.html">Home</a>
+    <a href="items.html" class="active">All Items</a>
+    <a href="report-lost.html">Report Lost</a>
+    <a href="report-found.html">Report Found</a>
+    <a href="dashboard.html" id="menuDashboard" style="display: none;">Dashboard</a>
+    <a href="admin.html" id="menuAdmin" style="display: none;">Admin</a>
+    <a href="login.html" id="menuLogin">Log In</a>
+    <a href="index.html" id="menuLogout" style="display: none;" onclick="logout()">Log Out</a>
+  </div>
+
+  <div class="main">
+    <h1>All Items</h1>
+    <p>These are all the lost and found items reported by students and staff.</p>
+
+    <div class="filters">
+      <div>
+        <label for="search">Search</label>
+        <input type="text" id="search" placeholder="Name or detail">
+      </div>
+      <div>
+        <label for="category">Category</label>
+        <select id="category">
+          <option value="">All</option>
+        </select>
+      </div>
+      <div>
+        <label for="location">Location</label>
+        <select id="location">
+          <option value="">All</option>
+        </select>
+      </div>
+      <div>
+        <label for="status">Status</label>
+        <select id="status">
+          <option value="">All</option>
+        </select>
+      </div>
+      <div>
+        <label for="date">From date</label>
+        <input type="date" id="date">
+      </div>
+      <button type="button" class="button" id="clearButton">Clear</button>
+    </div>
+
+    <p id="count"></p>
+    <div class="item-list" id="list"></div>
+
+    <div class="note" id="empty" style="display: none;">
+      No item matches. Try fewer words or clear the filters.
+      If your item is not here, <a href="report-lost.html">report it as lost</a>.
+    </div>
+  </div>
+
+  <div class="footer">
+    <p>University Lost and Found Portal. ICT Lab semester project by Sumaira Shah, Muhammad Shafay and M. Saad Tariq.</p>
+  </div>
+
+  <script src="js/config.js"></script>
+  <script src="js/storage.js"></script>
+  <script src="js/common.js"></script>
+  <script src="js/items.js"></script>
+
+</body>
+</html>
